@@ -13,7 +13,7 @@ Custom nodes used by **master v4 / v4.5 Illustrious** regional NTR workflows (At
 ### Git clone
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/Unitas81/ComfyUI-FilterLoRATriggers.git
+git clone https://github.com/DrkSun81/ComfyUI-FilterLoRATriggers.git
 ```
 
 ### Manual
